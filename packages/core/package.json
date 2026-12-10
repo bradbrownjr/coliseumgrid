@@ -14,7 +14,7 @@
     "test:browser": "vitest run --project browser"
   },
   "devDependencies": {
-    "@vitest/browser-playwright": "5.1.0",
-    "playwright": "1.65.1"
+    "@vitest/browser-playwright": "5.1.2",
+    "playwright": "1.65.2"
   }
 }
